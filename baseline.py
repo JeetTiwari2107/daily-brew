@@ -81,6 +81,8 @@ KNOWLEDGE BASE:
 
 def call_llm_details(system, user):
     """Return text, raw usage metadata, token counts, and response status."""
+    import socket
+
     api_key = load_api_key()
     url = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
@@ -103,32 +105,50 @@ def call_llm_details(system, user):
 
     retried_429 = False
     retry_wait_s = 0
+    attempts = 0
+    timeout_attempts = 0
 
-    for attempt in range(2):
+    while True:
+        attempts += 1
+        request_start = time.monotonic()
         try:
             with urlopen(request, timeout=REQUEST_TIMEOUT_S) as response:
                 result = json.loads(response.read().decode("utf-8"))
             break
         except HTTPError as error:
-            if error.code == 429 and attempt == 0:
-                retry_wait_s = retry_delay(error.headers.get("Retry-After"))
+            if error.code == 429 and not retried_429:
+                wait_s = retry_delay(error.headers.get("Retry-After"))
                 retried_429 = True
-                time.sleep(retry_wait_s)
+                time.sleep(wait_s)
+                retry_wait_s += wait_s
                 continue
 
             if error.code == 429:
                 raise RuntimeError(
-                    "Gemini request failed with HTTP 429 after one retry."
+                    f"Gemini request failed with HTTP 429 after {attempts} attempts."
                 ) from None
 
             error_body = error.read(300).decode("utf-8", errors="replace")
             raise RuntimeError(
                 f"Gemini request failed with HTTP {error.code}: {error_body}"
             ) from None
-        except (TimeoutError, URLError) as error:
-            raise RuntimeError(
-                f"Gemini request failed: {error}"
-            ) from None
+        except (TimeoutError, socket.timeout, URLError) as error:
+            is_timeout = isinstance(error, (TimeoutError, socket.timeout))
+            if isinstance(error, URLError):
+                is_timeout = isinstance(
+                    error.reason, (TimeoutError, socket.timeout)
+                )
+            if not is_timeout:
+                raise RuntimeError(f"Gemini request failed: {error}") from None
+
+            retry_wait_s += time.monotonic() - request_start
+            timeout_attempts += 1
+            if timeout_attempts >= 3:
+                raise RuntimeError(
+                    f"Gemini request failed after {attempts} attempts: {error}"
+                ) from None
+            time.sleep(5)
+            retry_wait_s += 5
 
     candidates = result.get("candidates", [])
     candidate = candidates[0] if candidates else {}
@@ -167,6 +187,7 @@ def call_llm_details(system, user):
         "total_tokens": total_tokens,
         "retried_429": retried_429,
         "retry_wait_s": retry_wait_s,
+        "attempts": attempts,
         "finish_reason": finish_reason,
         "block_reason": block_reason,
     }
@@ -198,6 +219,7 @@ def answer(question):
         "usage_metadata": details["usage_metadata"],
         "retried_429": details["retried_429"],
         "retry_wait_s": details["retry_wait_s"],
+        "attempts": details["attempts"],
         "finish_reason": details["finish_reason"],
         "block_reason": details["block_reason"],
         "latency_s": round(time.time() - start, 2),

@@ -1,0 +1,3 @@
+id: kb-007
+topic: instant-coffee-preparation
+text: Stir 1 teaspoon of instant coffee into 200 ml of hot water, then add milk or sugar if you like.

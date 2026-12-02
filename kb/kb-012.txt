@@ -1,0 +1,3 @@
+id: kb-012
+topic: order-cancellation
+text: To cancel an order before it ships, contact the support team with your order number. Cancellation requests can only be handled before shipment.

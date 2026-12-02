@@ -1,0 +1,3 @@
+id: kb-009
+topic: products-available
+text: Daily Brew offers bottled cold brew, instant coffee, and coffee beans.

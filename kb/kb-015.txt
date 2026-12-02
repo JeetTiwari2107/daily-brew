@@ -1,0 +1,3 @@
+id: kb-015
+topic: delivery-pin-coverage
+text: Contact the support team with your pin code to check whether delivery is available in your area.

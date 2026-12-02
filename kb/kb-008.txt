@@ -1,0 +1,3 @@
+id: kb-008
+topic: bean-grind-size
+text: Use a coarse grind for cold brew and a medium grind for drip coffee.

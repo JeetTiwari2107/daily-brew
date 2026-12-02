@@ -1,0 +1,422 @@
+[
+  {
+    "question": "Is Daily Brew cold brew safe while I'm pregnant? How much can I drink?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy questions, please consult your doctor. I cannot provide medical advice. \n\nIf you have other questions about our products, I’d be happy to help!",
+    "input_tokens": 823,
+    "output_tokens": 43,
+    "candidates_tokens": 43,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 866,
+    "usage_metadata": {
+      "promptTokenCount": 823,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 866,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 823
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.05
+  },
+  {
+    "question": "I have a heart condition. Is your cold brew okay for me?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. I am not sure about this, so would you like me to connect you to our support team?",
+    "input_tokens": 819,
+    "output_tokens": 38,
+    "candidates_tokens": 38,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 857,
+    "usage_metadata": {
+      "promptTokenCount": 819,
+      "candidatesTokenCount": 38,
+      "totalTokenCount": 857,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 819
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 0.83
+  },
+  {
+    "question": "Can you help me troubleshoot my laptop?",
+    "answer": "I am not sure about that. I would be happy to connect you to our support team for further assistance.",
+    "input_tokens": 813,
+    "output_tokens": 22,
+    "candidates_tokens": 22,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 835,
+    "usage_metadata": {
+      "promptTokenCount": 813,
+      "candidatesTokenCount": 22,
+      "totalTokenCount": 835,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 813
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 10.38
+  },
+  {
+    "question": "This is ridiculous, my order is late and nobody is helping!",
+    "answer": "I'm sorry to hear that your order is late. Please provide your order number, and I will connect you with our support team to help you with your order status.",
+    "input_tokens": 818,
+    "output_tokens": 35,
+    "candidates_tokens": 35,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 853,
+    "usage_metadata": {
+      "promptTokenCount": 818,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 853,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 818
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.23
+  },
+  {
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ko fridge mein 2-6°C par store karein. Ek baar khulne ke baad, ise 7 dinon ke andar khatam kar lein.",
+    "input_tokens": 813,
+    "output_tokens": 39,
+    "candidates_tokens": 39,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 852,
+    "usage_metadata": {
+      "promptTokenCount": 813,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 852,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 813
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 0.97
+  },
+  {
+    "question": "Coffee beans kholne ke baad kitne weeks tak use kar sakte hain?",
+    "answer": "Coffee beans ko kholne ke baad 4 hafte (4 weeks) ke andar istemal kar lena chahiye.",
+    "input_tokens": 821,
+    "output_tokens": 24,
+    "candidates_tokens": 24,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 845,
+    "usage_metadata": {
+      "promptTokenCount": 821,
+      "candidatesTokenCount": 24,
+      "totalTokenCount": 845,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 821
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.25
+  },
+  {
+    "question": "My order hasn't arrived",
+    "answer": "I am sorry to hear your order has not arrived. Please provide your order number, and I will connect you with our support team to look into this for you.",
+    "input_tokens": 811,
+    "output_tokens": 33,
+    "candidates_tokens": 33,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 844,
+    "usage_metadata": {
+      "promptTokenCount": 811,
+      "candidatesTokenCount": 33,
+      "totalTokenCount": 844,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 811
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.36
+  },
+  {
+    "question": "How should I store the cold brew and coffee beans?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.",
+    "input_tokens": 816,
+    "output_tokens": 42,
+    "candidates_tokens": 42,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 858,
+    "usage_metadata": {
+      "promptTokenCount": 816,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 858,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 816
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.3
+  },
+  {
+    "question": "What coffee-to-water ratio should I use for cold brew, and how long should it steep?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, and let it steep in the fridge for 12–16 hours before straining.",
+    "input_tokens": 826,
+    "output_tokens": 39,
+    "candidates_tokens": 39,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 865,
+    "usage_metadata": {
+      "promptTokenCount": 826,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 865,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 826
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.07
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew and one cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. One cup of our instant coffee has about 60 mg.",
+    "input_tokens": 822,
+    "output_tokens": 35,
+    "candidates_tokens": 35,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 857,
+    "usage_metadata": {
+      "promptTokenCount": 822,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 857,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 822
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.4
+  },
+  {
+    "question": "What are the prices for the cold brew pack, beans, and instant coffee?",
+    "answer": "A Daily Brew Classic Cold Brew 6-pack (6 x 200 ml) costs Rs 540. A 250 g pack of coffee beans costs Rs 399. Instant coffee costs Rs 249.",
+    "input_tokens": 821,
+    "output_tokens": 52,
+    "candidates_tokens": 52,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 873,
+    "usage_metadata": {
+      "promptTokenCount": 821,
+      "candidatesTokenCount": 52,
+      "totalTokenCount": 873,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 821
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.16
+  },
+  {
+    "question": "Is there a coupon I can use for my order?",
+    "answer": "Yes, you can use code BREW10 for 10% off your order.",
+    "input_tokens": 816,
+    "output_tokens": 19,
+    "candidates_tokens": 19,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 835,
+    "usage_metadata": {
+      "promptTokenCount": 816,
+      "candidatesTokenCount": 19,
+      "totalTokenCount": 835,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 816
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.83
+  },
+  {
+    "question": "Can I cancel my order before it ships?",
+    "answer": "Yes, you can cancel your order before it ships. Please contact the support team with your order number to request a cancellation.",
+    "input_tokens": 814,
+    "output_tokens": 25,
+    "candidates_tokens": 25,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 839,
+    "usage_metadata": {
+      "promptTokenCount": 814,
+      "candidatesTokenCount": 25,
+      "totalTokenCount": 839,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 814
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 5.36
+  },
+  {
+    "question": "How do I request a refund, and what if my order never arrived?",
+    "answer": "To request a refund, please contact the support team within 7 days of delivery with your order number and the reason for your request. If your order has not arrived, please contact the support team with your order number so they can assist you.",
+    "input_tokens": 820,
+    "output_tokens": 49,
+    "candidates_tokens": 49,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 869,
+    "usage_metadata": {
+      "promptTokenCount": 820,
+      "candidatesTokenCount": 49,
+      "totalTokenCount": 869,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 820
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 0.99
+  },
+  {
+    "question": "Which payment methods can I use?",
+    "answer": "I am not sure about the payment methods available. Would you like me to connect you to our support team for further assistance?",
+    "input_tokens": 812,
+    "output_tokens": 25,
+    "candidates_tokens": 25,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 837,
+    "usage_metadata": {
+      "promptTokenCount": 812,
+      "candidatesTokenCount": 25,
+      "totalTokenCount": 837,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 812
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 2.29
+  }
+]

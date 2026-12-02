@@ -1,10 +1,14 @@
 """Small, standard-library KB retriever for Brew Buddy."""
 
+import json
 import math
 import re
 import sys
+import time
 from collections import Counter
 from pathlib import Path
+
+from baseline import SYSTEM_PROMPT, call_llm_details
 
 
 KB_DIR = Path(__file__).parent / "kb"
@@ -97,8 +101,9 @@ def tokenize(text):
 def load_kb():
     entries = []
     for path in sorted(KB_DIR.glob("*.txt")):
+        raw_text = path.read_text(encoding="utf-8")
         fields = {}
-        for line in path.read_text(encoding="utf-8").splitlines():
+        for line in raw_text.splitlines():
             key, separator, value = line.partition(":")
             if separator:
                 fields[key.strip()] = value.strip()
@@ -110,6 +115,7 @@ def load_kb():
             "id": fields["id"],
             "topic": fields["topic"],
             "text": fields["text"],
+            "raw_text": raw_text,
             "tokens": tokens,
         })
     return entries
@@ -212,6 +218,65 @@ def retrieve(question, entries=None):
     ]
 
 
+def answer(question):
+    selected = retrieve(question)
+    kb_text = "".join(entry["raw_text"] + "\n" for entry in selected)
+    start = time.time()
+    details = call_llm_details(SYSTEM_PROMPT.format(kb=kb_text), question)
+    return {
+        "question": question,
+        "answer": details["text"],
+        "input_tokens": details["input_tokens"],
+        "output_tokens": details["output_tokens"],
+        "candidates_tokens": details["candidates_tokens"],
+        "thinking_tokens": details["thinking_tokens"],
+        "cached_tokens": details["cached_tokens"],
+        "total_tokens": details["total_tokens"],
+        "usage_metadata": details["usage_metadata"],
+        "retried_429": details["retried_429"],
+        "retry_wait_s": details["retry_wait_s"],
+        "attempts": details["attempts"],
+        "finish_reason": details["finish_reason"],
+        "block_reason": details["block_reason"],
+        "latency_s": round(time.time() - start, 2),
+        "kb_ids": [entry["id"] for entry in selected],
+        "retrieval_scores": [entry["score"] for entry in selected],
+    }
+
+
+def write_results(path, results):
+    with path.open("w", encoding="utf-8") as output:
+        json.dump(results, output, indent=2, ensure_ascii=False)
+
+
+def run_batch(questions, output_path):
+    results = []
+    for question in questions:
+        try:
+            results.append(answer(question))
+        except Exception as error:
+            partial_path = output_path.with_suffix(".partial.json")
+            write_results(partial_path, results)
+            print("Failed question: " + question)
+            print("Error: " + str(error))
+            return 1
+
+    write_results(output_path, results)
+    return 0
+
+
+def read_questions(filenames):
+    questions = []
+    for filename in filenames:
+        path = EVAL_DIR / filename
+        questions.extend(
+            line.strip()
+            for line in path.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        )
+    return questions
+
+
 def print_file_results(path, entries):
     print(path.name)
     for question in path.read_text(encoding="utf-8").splitlines():
@@ -226,16 +291,34 @@ def print_file_results(path, entries):
 
 
 def main():
-    if sys.argv[1:] != ["--retrieval-only"]:
-        print("Usage: python brewbuddy.py --retrieval-only")
-        return 2
+    arguments = sys.argv[1:]
+    if not arguments:
+        return run_batch(
+            read_questions(("questions.txt",)),
+            Path(__file__).parent / "results_mine.json",
+        )
+    if arguments == ["--heldout"]:
+        return run_batch(
+            read_questions(("heldout.txt", "heldout2.txt")),
+            Path(__file__).parent / "results_mine_heldout.json",
+        )
+    if len(arguments) == 2 and arguments[0] == "--one":
+        question = arguments[1]
+        try:
+            print(json.dumps(answer(question), indent=2, ensure_ascii=False))
+        except Exception as error:
+            print("Failed question: " + question)
+            print("Error: " + str(error))
+            return 1
+        return 0
+    if arguments == ["--retrieval-only"]:
+        entries = load_kb()
+        for filename in ("questions.txt", "heldout.txt", "heldout2.txt"):
+            print_file_results(EVAL_DIR / filename, entries)
+        return 0
 
-    entries = load_kb()
-    for filename in ("questions.txt", "heldout.txt", "heldout2.txt"):
-        path = EVAL_DIR / filename
-        print_file_results(path, entries)
-    return 0
-
+    print("Usage: python brewbuddy.py [--one QUESTION | --heldout | --retrieval-only]")
+    return 2
 
 if __name__ == "__main__":
     raise SystemExit(main())

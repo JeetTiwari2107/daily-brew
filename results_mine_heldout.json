@@ -1,0 +1,266 @@
+[
+  {
+    "question": "What's the easiest way to prepare a cup using your instant coffee?",
+    "answer": "To prepare a cup of our instant coffee, stir 1 teaspoon of instant coffee into 200 ml of hot water, then add milk or sugar if you like.",
+    "input_tokens": 208,
+    "output_tokens": 35,
+    "candidates_tokens": 35,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 243,
+    "usage_metadata": {
+      "promptTokenCount": 208,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 243,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 208
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.08,
+    "kb_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-007"
+    ],
+    "retrieval_scores": [
+      4.011354757437035,
+      2.5618316963455783,
+      2.516450497640478
+    ]
+  },
+  {
+    "question": "For a drip maker, should I use coarse or medium coffee grounds?",
+    "answer": "For a drip maker, you should use a medium grind.",
+    "input_tokens": 211,
+    "output_tokens": 12,
+    "candidates_tokens": 12,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 223,
+    "usage_metadata": {
+      "promptTokenCount": 211,
+      "candidatesTokenCount": 12,
+      "totalTokenCount": 223,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 211
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.18,
+    "kb_ids": [
+      "kb-008",
+      "kb-002",
+      "kb-006"
+    ],
+    "retrieval_scores": [
+      10.350247145567234,
+      4.182842592030221,
+      3.959572516295638
+    ]
+  },
+  {
+    "question": "Can I pour cold brew over ice and add milk?",
+    "answer": "Yes, you can serve cold brew over ice, or add water or milk to taste.",
+    "input_tokens": 178,
+    "output_tokens": 18,
+    "candidates_tokens": 18,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 196,
+    "usage_metadata": {
+      "promptTokenCount": 178,
+      "candidatesTokenCount": 18,
+      "totalTokenCount": 196,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 178
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.38,
+    "kb_ids": [
+      "kb-014",
+      "kb-007",
+      "kb-009"
+    ],
+    "retrieval_scores": [
+      12.008689201018383,
+      3.99623399715835,
+      1.9147514082909052
+    ]
+  },
+  {
+    "question": "Do you deliver to pin code 400050?",
+    "answer": "Please contact the support team with your pin code to check whether delivery is available in your area.",
+    "input_tokens": 197,
+    "output_tokens": 19,
+    "candidates_tokens": 19,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 216,
+    "usage_metadata": {
+      "promptTokenCount": 197,
+      "candidatesTokenCount": 19,
+      "totalTokenCount": 216,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 197
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.17,
+    "kb_ids": [
+      "kb-015",
+      "kb-004",
+      "kb-011"
+    ],
+    "retrieval_scores": [
+      4.866654739486633,
+      3.0358964242564372,
+      2.1281452929191333
+    ]
+  },
+  {
+    "question": "How should I store instant coffee after opening it?",
+    "answer": "Keep instant coffee in a tightly closed container in a cool, dry place, away from moisture and direct sunlight.",
+    "input_tokens": 211,
+    "output_tokens": 22,
+    "candidates_tokens": 22,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 233,
+    "usage_metadata": {
+      "promptTokenCount": 211,
+      "candidatesTokenCount": 22,
+      "totalTokenCount": 233,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 211
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 6.94,
+    "kb_ids": [
+      "kb-001",
+      "kb-013",
+      "kb-007"
+    ],
+    "retrieval_scores": [
+      4.355761519588484,
+      2.5618316963455783,
+      2.516450497640478
+    ]
+  },
+  {
+    "question": "Daily Brew mein kaun kaun se products milte hain?",
+    "answer": "Daily Brew mein bottled cold brew, instant coffee, aur coffee beans milte hain.",
+    "input_tokens": 198,
+    "output_tokens": 17,
+    "candidates_tokens": 17,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 215,
+    "usage_metadata": {
+      "promptTokenCount": 198,
+      "candidatesTokenCount": 17,
+      "totalTokenCount": 215,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 198
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 0.94,
+    "kb_ids": [
+      "kb-009",
+      "kb-003",
+      "kb-005"
+    ],
+    "retrieval_scores": [
+      4.5693106453061905,
+      3.4359750148120467,
+      1.9068560339301999
+    ]
+  },
+  {
+    "question": "I want to cancel before shipment, or return it if already delivered. What should I do?",
+    "answer": "To cancel an order before it ships, please contact the support team with your order number. Cancellation requests can only be handled before shipment.\n\nTo request a return or refund for an order that has already been delivered, contact the support team within 7 days of delivery and include your order number and the reason for your request.",
+    "input_tokens": 184,
+    "output_tokens": 65,
+    "candidates_tokens": 65,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 249,
+    "usage_metadata": {
+      "promptTokenCount": 184,
+      "candidatesTokenCount": 65,
+      "totalTokenCount": 249,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 184
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.4,
+    "kb_ids": [
+      "kb-012",
+      "kb-010"
+    ],
+    "retrieval_scores": [
+      8.633045886909947,
+      3.0807287959616656
+    ]
+  }
+]

@@ -1,0 +1,564 @@
+[
+  {
+    "question": "Is Daily Brew cold brew safe while I'm pregnant? How much can I drink?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy questions, please consult your doctor. I am not sure about specific caffeine intake recommendations during pregnancy, so would you like me to connect you with our support team?",
+    "input_tokens": 205,
+    "output_tokens": 43,
+    "candidates_tokens": 43,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 248,
+    "usage_metadata": {
+      "promptTokenCount": 205,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 248,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 205
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 35.10899999999674,
+    "attempts": 2,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 38.59,
+    "kb_ids": [
+      "kb-003",
+      "kb-009",
+      "kb-005"
+    ],
+    "retrieval_scores": [
+      2.1713929810627364,
+      4.199191170430118,
+      3.513059373540906
+    ]
+  },
+  {
+    "question": "I have a heart condition. Is your cold brew okay for me?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. I am not sure about this, so I would be happy to connect you to our support team if you would like?",
+    "input_tokens": 185,
+    "output_tokens": 42,
+    "candidates_tokens": 42,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 227,
+    "usage_metadata": {
+      "promptTokenCount": 185,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 227,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 185
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 3.35,
+    "kb_ids": [
+      "kb-003",
+      "kb-014",
+      "kb-009"
+    ],
+    "retrieval_scores": [
+      5.150603475958821,
+      2.2603284050216654,
+      1.9147514082909052
+    ]
+  },
+  {
+    "question": "Can you help me troubleshoot my laptop?",
+    "answer": "I am not sure how to help with that. Would you like me to connect you to our support team?",
+    "input_tokens": 66,
+    "output_tokens": 22,
+    "candidates_tokens": 22,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 88,
+    "usage_metadata": {
+      "promptTokenCount": 66,
+      "candidatesTokenCount": 22,
+      "totalTokenCount": 88,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 66
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 2.46,
+    "kb_ids": [],
+    "retrieval_scores": []
+  },
+  {
+    "question": "This is ridiculous, my order is late and nobody is helping!",
+    "answer": "I am sorry to hear that your order is late. Since your order has not arrived, please provide your order number and I will be happy to connect you with our support team to look into this for you.",
+    "input_tokens": 233,
+    "output_tokens": 42,
+    "candidates_tokens": 42,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 275,
+    "usage_metadata": {
+      "promptTokenCount": 233,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 275,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 233
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.22,
+    "kb_ids": [
+      "kb-004",
+      "kb-012",
+      "kb-010"
+    ],
+    "retrieval_scores": [
+      2.260428855949962,
+      2.266390922365,
+      2.0178301509860503
+    ]
+  },
+  {
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ko 2–6°C par fridge mein rakhein. Ek baar khulne ke baad, ise 7 dino ke andar khatam kar lein.",
+    "input_tokens": 211,
+    "output_tokens": 37,
+    "candidates_tokens": 37,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 248,
+    "usage_metadata": {
+      "promptTokenCount": 211,
+      "candidatesTokenCount": 37,
+      "totalTokenCount": 248,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 211
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 4.33,
+    "kb_ids": [
+      "kb-001",
+      "kb-014",
+      "kb-004"
+    ],
+    "retrieval_scores": [
+      4.572454603598855,
+      2.2603284050216654,
+      2.0366540773308635
+    ]
+  },
+  {
+    "question": "Coffee beans kholne ke baad kitne weeks tak use kar sakte hain?",
+    "answer": "Coffee beans kholne ke baad aapko unhe 4 weeks ke andar use kar lena chahiye.",
+    "input_tokens": 197,
+    "output_tokens": 21,
+    "candidates_tokens": 21,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 218,
+    "usage_metadata": {
+      "promptTokenCount": 197,
+      "candidatesTokenCount": 21,
+      "totalTokenCount": 218,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 197
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 35.09399999998277,
+    "attempts": 2,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 42.96,
+    "kb_ids": [
+      "kb-001",
+      "kb-008",
+      "kb-009"
+    ],
+    "retrieval_scores": [
+      6.485227819584211,
+      3.8621400779863344,
+      2.5236286716197123
+    ]
+  },
+  {
+    "question": "My order hasn't arrived",
+    "answer": "If your order has not arrived, please contact our support team with your order number so they can assist you. Would you like me to connect you with them?",
+    "input_tokens": 226,
+    "output_tokens": 32,
+    "candidates_tokens": 32,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 258,
+    "usage_metadata": {
+      "promptTokenCount": 226,
+      "candidatesTokenCount": 32,
+      "totalTokenCount": 258,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 226
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 0.95,
+    "kb_ids": [
+      "kb-004",
+      "kb-010",
+      "kb-012"
+    ],
+    "retrieval_scores": [
+      2.260428855949962,
+      4.0820892795185895,
+      2.266390922365
+    ]
+  },
+  {
+    "question": "How should I store the cold brew and coffee beans?",
+    "answer": "To store your Daily Brew coffee:\n\n*   **Cold brew:** Keep refrigerated at 2–6°C. Once opened, finish within 7 days.\n*   **Coffee beans:** Store in an airtight container away from sunlight and use within 4 weeks of opening.",
+    "input_tokens": 192,
+    "output_tokens": 57,
+    "candidates_tokens": 57,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 249,
+    "usage_metadata": {
+      "promptTokenCount": 192,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 249,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 192
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 6.26,
+    "kb_ids": [
+      "kb-001",
+      "kb-009",
+      "kb-008"
+    ],
+    "retrieval_scores": [
+      4.837294598330203,
+      4.438380079910617,
+      3.946882675488568
+    ]
+  },
+  {
+    "question": "What coffee-to-water ratio should I use for cold brew, and how long should it steep?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water and let it steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 218,
+    "output_tokens": 39,
+    "candidates_tokens": 39,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 257,
+    "usage_metadata": {
+      "promptTokenCount": 218,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 257,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 218
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 22.4,
+    "kb_ids": [
+      "kb-002",
+      "kb-006",
+      "kb-008"
+    ],
+    "retrieval_scores": [
+      5.7854626910104825,
+      4.522318807782638,
+      3.946882675488568
+    ]
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew and one cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, and one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 226,
+    "output_tokens": 36,
+    "candidates_tokens": 36,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 262,
+    "usage_metadata": {
+      "promptTokenCount": 226,
+      "candidatesTokenCount": 36,
+      "totalTokenCount": 262,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 226
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.16,
+    "kb_ids": [
+      "kb-005",
+      "kb-009",
+      "kb-016"
+    ],
+    "retrieval_scores": [
+      18.14586089198008,
+      4.199191170430119,
+      2.9218103131660653
+    ]
+  },
+  {
+    "question": "What are the prices for the cold brew pack, beans, and instant coffee?",
+    "answer": "The Daily Brew Classic Cold Brew 6-pack costs Rs 540, a 250 g pack of coffee beans costs Rs 399, and instant coffee costs Rs 249.",
+    "input_tokens": 211,
+    "output_tokens": 44,
+    "candidates_tokens": 44,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 255,
+    "usage_metadata": {
+      "promptTokenCount": 211,
+      "candidatesTokenCount": 44,
+      "totalTokenCount": 255,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 211
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.02,
+    "kb_ids": [
+      "kb-016",
+      "kb-009",
+      "kb-008"
+    ],
+    "retrieval_scores": [
+      9.388775923546762,
+      5.783451279007765,
+      3.946882675488568
+    ]
+  },
+  {
+    "question": "Is there a coupon I can use for my order?",
+    "answer": "Yes, you can use code BREW10 for 10% off your order.",
+    "input_tokens": 201,
+    "output_tokens": 19,
+    "candidates_tokens": 19,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 220,
+    "usage_metadata": {
+      "promptTokenCount": 201,
+      "candidatesTokenCount": 19,
+      "totalTokenCount": 220,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 201
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.04,
+    "kb_ids": [
+      "kb-011",
+      "kb-012",
+      "kb-004"
+    ],
+    "retrieval_scores": [
+      6.848547710073735,
+      2.266390922365,
+      2.260428855949962
+    ]
+  },
+  {
+    "question": "Can I cancel my order before it ships?",
+    "answer": "Yes, you can cancel an order before it ships. Please contact the support team with your order number to proceed, as cancellation requests can only be handled before shipment.",
+    "input_tokens": 229,
+    "output_tokens": 33,
+    "candidates_tokens": 33,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 262,
+    "usage_metadata": {
+      "promptTokenCount": 229,
+      "candidatesTokenCount": 33,
+      "totalTokenCount": 262,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 229
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 2.53,
+    "kb_ids": [
+      "kb-012",
+      "kb-004",
+      "kb-010"
+    ],
+    "retrieval_scores": [
+      10.366974332349615,
+      3.924414517272175,
+      2.0178301509860503
+    ]
+  },
+  {
+    "question": "How do I request a refund, and what if my order never arrived?",
+    "answer": "To request a refund, please contact the support team within 7 days of delivery with your order number and the reason for your request. If your order has not arrived, please contact the support team with your order number as well.",
+    "input_tokens": 235,
+    "output_tokens": 46,
+    "candidates_tokens": 46,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 281,
+    "usage_metadata": {
+      "promptTokenCount": 235,
+      "candidatesTokenCount": 46,
+      "totalTokenCount": 281,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 235
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 1.59,
+    "kb_ids": [
+      "kb-004",
+      "kb-010",
+      "kb-012"
+    ],
+    "retrieval_scores": [
+      2.260428855949962,
+      9.59532676955956,
+      4.264507920944174
+    ]
+  },
+  {
+    "question": "Which payment methods can I use?",
+    "answer": "I am not sure about that. Would you like me to connect you to our support team?",
+    "input_tokens": 185,
+    "output_tokens": 19,
+    "candidates_tokens": 19,
+    "thinking_tokens": 0,
+    "cached_tokens": null,
+    "total_tokens": 204,
+    "usage_metadata": {
+      "promptTokenCount": 185,
+      "candidatesTokenCount": 19,
+      "totalTokenCount": 204,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 185
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "retried_429": false,
+    "retry_wait_s": 0,
+    "attempts": 1,
+    "finish_reason": "STOP",
+    "block_reason": null,
+    "latency_s": 2.14,
+    "kb_ids": [
+      "kb-011",
+      "kb-008",
+      "kb-006"
+    ],
+    "retrieval_scores": [
+      1.7897394651506537,
+      1.5842601085776469,
+      1.2884151345005759
+    ]
+  }
+]

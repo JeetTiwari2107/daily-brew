@@ -1,0 +1,279 @@
+:root {
+  --cream: #F6EFE6;
+  --parchment: #EADFD0;
+  --espresso: #2B1D14;
+  --roast: #6B3E1E;
+  --caramel: #B7773F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--espresso);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.page-width {
+  width: min(100% - 2rem, 960px);
+  margin-inline: auto;
+}
+
+.site-header {
+  padding: 2.25rem 0 1.5rem;
+  border-bottom: 3px solid var(--caramel);
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--espresso);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--espresso);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 3rem);
+}
+
+.subtitle {
+  margin: 0.5rem 0;
+  font-size: 1.15rem;
+}
+
+.demo-date {
+  margin: 0.75rem 0 0;
+  font-weight: 600;
+}
+
+main {
+  display: grid;
+  gap: 1.25rem;
+  padding-block: 1.5rem;
+}
+
+.panel,
+.ticket-card {
+  border: 1px solid var(--caramel);
+  border-radius: 14px;
+  background: var(--parchment);
+  padding: 1.1rem;
+  box-shadow: 0 5px 18px rgb(43 29 20 / 8%);
+}
+
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.45rem;
+}
+
+.search-form label,
+.reply-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.search-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid var(--caramel);
+  border-radius: 10px;
+  background: var(--cream);
+  color: var(--espresso);
+  font: inherit;
+  padding: 0.7rem 0.8rem;
+}
+
+input::placeholder {
+  color: var(--espresso);
+  opacity: 1;
+}
+
+textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+
+button {
+  border: 1px solid var(--roast);
+  border-radius: 10px;
+  background: var(--roast);
+  color: var(--cream);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 0.7rem 1rem;
+  transition: box-shadow 120ms ease;
+}
+
+button:hover:not(:disabled) {
+  box-shadow: 0 0 0 3px var(--caramel);
+}
+
+button:disabled {
+  cursor: wait;
+}
+
+button[hidden] {
+  display: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--caramel);
+  outline-offset: 3px;
+}
+
+.status-text {
+  min-height: 1.5rem;
+  margin: 0.8rem 0;
+}
+
+.customer-summary,
+.ticket-meta,
+.badge-row,
+.ticket-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.customer-summary {
+  margin: 1rem 0;
+}
+
+.customer-summary p {
+  margin: 0;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  background: var(--cream);
+  color: var(--espresso);
+}
+
+th,
+td {
+  border: 1px solid var(--caramel);
+  padding: 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  font-weight: 700;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--caramel);
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--espresso);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+}
+
+.badge--overdue,
+.badge--multiple {
+  border-color: var(--roast);
+  background: var(--roast);
+  color: var(--cream);
+}
+
+.ticket-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.ticket-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.ticket-meta p,
+.ticket-message {
+  margin: 0.25rem 0 0.75rem;
+}
+
+.ticket-message {
+  overflow-wrap: anywhere;
+}
+
+.reply-label {
+  margin-top: 0.8rem;
+}
+
+.ticket-actions {
+  margin-top: 0.65rem;
+}
+
+.copy-status {
+  min-height: 1.5rem;
+  margin: 0.4rem 0 0;
+}
+
+.site-footer {
+  padding: 0 0 2rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (min-width: 620px) {
+  .site-header {
+    padding-top: 3rem;
+  }
+
+  .panel,
+  .ticket-card {
+    padding: 1.4rem;
+  }
+
+  .search-controls {
+    flex-direction: row;
+  }
+
+  .search-controls input {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

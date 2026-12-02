@@ -25,11 +25,11 @@ def _read_csv(path, columns):
         return list(reader)
 
 
-def build_db(path=":memory:"):
+def build_db(path=":memory:", check_same_thread=True):
     """Create and populate the orders and tickets tables from the CSV files."""
     orders = _read_csv(ORDERS_CSV, ORDER_COLUMNS)
     tickets = _read_csv(TICKETS_CSV, TICKET_COLUMNS)
-    conn = sqlite3.connect(path)
+    conn = sqlite3.connect(path, check_same_thread=check_same_thread)
     conn.row_factory = sqlite3.Row
     try:
         conn.executescript(

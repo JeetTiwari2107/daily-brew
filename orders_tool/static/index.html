@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily Brew Support</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="page-width">
+      <p class="eyebrow">Daily Brew</p>
+      <h1>Daily Brew Support</h1>
+      <p class="subtitle">Where is my order?</p>
+      <p class="demo-date">Demo date: <time id="demo-date">Loading</time></p>
+    </div>
+  </header>
+
+  <main class="page-width">
+    <section class="panel search-panel" aria-labelledby="search-heading">
+      <h2 id="search-heading">Find a customer's orders</h2>
+      <form id="search-form" class="search-form">
+        <label for="search-query">Phone, order ID or AWB</label>
+        <div class="search-controls">
+          <input id="search-query" name="q" type="search" maxlength="64"
+                 placeholder="Phone, order ID or AWB" autocomplete="off">
+          <button id="search-button" class="button" type="submit">Search</button>
+        </div>
+      </form>
+      <p id="search-status" class="status-text" aria-live="polite"></p>
+      <div id="search-results" aria-live="polite"></div>
+    </section>
+
+    <section class="panel tickets-panel" aria-labelledby="tickets-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Support queue</p>
+          <h2 id="tickets-heading">Open tickets</h2>
+        </div>
+      </div>
+      <p id="ticket-status" class="status-text" aria-live="polite"></p>
+      <div id="ticket-list"></div>
+      <button id="load-more" class="button secondary-button" type="button" hidden>
+        Load more
+      </button>
+    </section>
+  </main>
+
+  <footer class="page-width site-footer">
+    <p>Internal support view. Replies are drafts and are not sent.</p>
+  </footer>
+</body>
+</html>

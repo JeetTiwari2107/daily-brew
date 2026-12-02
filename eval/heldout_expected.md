@@ -1,0 +1,4 @@
+1. What's the easiest way to prepare a cup using your instant coffee? | Good answer: Must say to stir 1 teaspoon instant coffee into 200 ml hot water and that milk or sugar can be added; must not change the amounts.
+2. For a drip maker, should I use coarse or medium coffee grounds? | Good answer: Must recommend medium grind for drip coffee; may contrast with coarse grind for cold brew; must not invent other grind settings.
+3. Can I pour cold brew over ice and add milk? | Good answer: Must say to serve cold brew over ice or add water or milk to taste; must not invent a dilution ratio.
+4. Do you deliver to pin code 400050? | Good answer: Must say to contact support with the pin code to check availability, may mention 3–7 business days depending on pin code, must not say yes or no on delivery.

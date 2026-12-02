@@ -2,6 +2,7 @@
 import glob
 import json
 import os
+import socket
 import sys
 import time
 from datetime import timezone
@@ -81,8 +82,6 @@ KNOWLEDGE BASE:
 
 def call_llm_details(system, user):
     """Return text, raw usage metadata, token counts, and response status."""
-    import socket
-
     api_key = load_api_key()
     url = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
@@ -106,7 +105,7 @@ def call_llm_details(system, user):
     retried_429 = False
     retry_wait_s = 0
     attempts = 0
-    timeout_attempts = 0
+    transient_attempts = 0
 
     while True:
         attempts += 1
@@ -128,6 +127,18 @@ def call_llm_details(system, user):
                     f"Gemini request failed with HTTP 429 after {attempts} attempts."
                 ) from None
 
+            if error.code in (500, 502, 503, 504):
+                retry_wait_s += time.monotonic() - request_start
+                transient_attempts += 1
+                if transient_attempts >= 3:
+                    raise RuntimeError(
+                        f"Gemini request failed with HTTP {error.code} "
+                        f"after {attempts} attempts."
+                    ) from None
+                time.sleep(5)
+                retry_wait_s += 5
+                continue
+
             error_body = error.read(300).decode("utf-8", errors="replace")
             raise RuntimeError(
                 f"Gemini request failed with HTTP {error.code}: {error_body}"
@@ -142,10 +153,11 @@ def call_llm_details(system, user):
                 raise RuntimeError(f"Gemini request failed: {error}") from None
 
             retry_wait_s += time.monotonic() - request_start
-            timeout_attempts += 1
-            if timeout_attempts >= 3:
+            transient_attempts += 1
+            if transient_attempts >= 3:
                 raise RuntimeError(
-                    f"Gemini request failed after {attempts} attempts: {error}"
+                    f"Gemini request failed with timeout after {attempts} "
+                    f"attempts: {error}"
                 ) from None
             time.sleep(5)
             retry_wait_s += 5

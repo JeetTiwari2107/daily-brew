@@ -1,0 +1,121 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876510000,2026-11-04T13:20:17,whatsapp,Could you check the latest update on my order?,open
+T504,9876510000,2026-11-20T09:11:20,email,Please help me with a delivery update.,open
+T505,9876510001,2026-09-03T03:13:24,whatsapp,I would like help with a return request.,open
+T506,9876510001,2026-10-02T09:15:05,whatsapp,I received the wrong product.,open
+T507,9876510002,2026-10-23T14:18:56,email,My parcel has not arrived yet.,open
+T508,9876510002,2026-10-27T22:41:09,whatsapp,Please share the status of my shipment.,open
+T509,9876510003,2026-10-26T17:25:04,whatsapp,I would like help with a return request.,open
+T510,9876510003,2026-09-25T12:14:22,email,Please help me with a delivery update.,open
+T511,9876510004,2026-09-05T21:05:35,whatsapp,I would like help with a return request.,open
+T512,9876510004,2026-09-18T23:53:57,whatsapp,I would like help with a return request.,open
+T513,9876510005,2026-10-11T03:49:54,whatsapp,Please help me with a delivery update.,open
+T514,9876510005,2026-09-22T23:43:11,whatsapp,Could you check the latest update on my order?,open
+T515,9876510086,2026-09-01T15:57:17,whatsapp,Please help me with a delivery update.,closed
+T516,9876510025,2026-10-16T03:14:04,whatsapp,My parcel has not arrived yet.,open
+T517,9876510010,2026-10-02T02:25:17,email,Please share the status of my shipment.,closed
+T518,9876510179,2026-09-10T23:43:25,email,I received the wrong product.,closed
+T519,9876510031,2026-09-25T02:26:37,whatsapp,I received the wrong product.,closed
+T520,9876510105,2026-09-17T17:06:28,whatsapp,I received the wrong product.,open
+T521,9876510122,2026-10-29T16:33:59,whatsapp,I need help with an item in my order.,closed
+T522,9876510125,2026-09-08T14:38:29,email,Can someone from support get back to me?,open
+T523,9876510041,2026-09-18T06:27:41,email,Please help me with a delivery update.,open
+T524,9876510134,2026-09-30T14:46:12,whatsapp,My parcel has not arrived yet.,open
+T525,9876510008,2026-10-11T08:38:14,whatsapp,Please help me with a delivery update.,closed
+T526,9876510051,2026-09-13T23:03:43,whatsapp,Can someone from support get back to me?,closed
+T527,9876510002,2026-11-23T14:01:56,whatsapp,I received the wrong product.,open
+T528,9876510020,2026-10-09T00:06:40,whatsapp,Please share the status of my shipment.,open
+T529,9876510154,2026-10-07T17:55:17,whatsapp,Can someone from support get back to me?,open
+T530,9876510028,2026-11-10T21:59:05,whatsapp,I would like help with a return request.,open
+T531,9876510158,2026-10-28T12:56:47,email,Can someone from support get back to me?,open
+T532,9876510179,2026-09-22T06:48:55,whatsapp,I would like help with a return request.,open
+T533,9876510061,2026-10-09T04:09:59,email,Please help me with a delivery update.,open
+T534,9876510129,2026-10-12T08:19:14,whatsapp,I would like help with a return request.,closed
+T535,9876510179,2026-11-08T11:04:13,whatsapp,Could you check the latest update on my order?,open
+T536,9876510081,2026-11-15T20:49:20,email,Could you check the latest update on my order?,open
+T537,9876510119,2026-09-11T19:58:56,whatsapp,I need help with an item in my order.,closed
+T538,9876510022,2026-10-25T00:22:13,whatsapp,I need help with an item in my order.,open
+T539,9876510006,2026-11-11T01:51:04,email,My parcel has not arrived yet.,closed
+T540,9876510004,2026-10-12T08:53:01,email,I need help with an item in my order.,closed
+T541,9876510027,2026-09-05T09:33:58,whatsapp,Please share the status of my shipment.,closed
+T542,9876510179,2026-10-16T00:59:33,whatsapp,Please share the status of my shipment.,open
+T543,9876510058,2026-10-31T11:24:38,email,Please share the status of my shipment.,closed
+T544,9876510177,2026-11-23T01:17:05,whatsapp,Please share the status of my shipment.,closed
+T545,9876510007,2026-11-21T20:25:10,whatsapp,I need help with an item in my order.,open
+T546,9876510156,2026-09-30T02:59:57,email,My parcel has not arrived yet.,closed
+T547,9876510008,2026-10-22T16:01:18,whatsapp,My parcel has not arrived yet.,open
+T548,9876510092,2026-11-21T22:55:56,email,Can someone from support get back to me?,open
+T549,9876510138,2026-09-23T07:20:26,whatsapp,I received the wrong product.,closed
+T550,9876510082,2026-10-13T13:03:06,email,Can someone from support get back to me?,open
+T551,9876510005,2026-09-17T12:03:28,email,I received the wrong product.,open
+T552,9876510049,2026-09-28T07:36:29,email,Please help me with a delivery update.,closed
+T553,9876510170,2026-09-13T06:05:12,email,My parcel has not arrived yet.,open
+T554,9876510152,2026-09-14T20:33:11,whatsapp,Please help me with a delivery update.,open
+T555,9876510113,2026-11-13T06:33:03,email,Please help me with a delivery update.,open
+T556,9876510144,2026-09-09T04:57:41,whatsapp,I need help with an item in my order.,open
+T557,9876510162,2026-10-23T17:10:50,email,I need help with an item in my order.,open
+T558,9876510129,2026-09-18T05:54:41,whatsapp,Could you check the latest update on my order?,closed
+T559,9876510027,2026-11-04T08:13:37,email,I would like help with a return request.,open
+T560,9876510061,2026-11-06T22:03:17,whatsapp,I need help with an item in my order.,open
+T561,9876510150,2026-09-20T12:33:15,whatsapp,My parcel has not arrived yet.,open
+T562,9876510033,2026-10-29T05:26:25,email,Can someone from support get back to me?,closed
+T563,9876510066,2026-10-07T22:17:07,whatsapp,Could you check the latest update on my order?,open
+T564,9876510063,2026-11-01T23:21:25,email,Please share the status of my shipment.,closed
+T565,9876510007,2026-09-28T14:49:28,whatsapp,Can someone from support get back to me?,open
+T566,9876510110,2026-11-13T03:17:31,email,Please help me with a delivery update.,closed
+T567,9876510056,2026-11-08T11:59:25,email,Please share the status of my shipment.,open
+T568,9876510142,2026-09-13T11:19:07,whatsapp,I received the wrong product.,closed
+T569,9876510061,2026-09-04T07:15:09,email,I received the wrong product.,closed
+T570,9876510040,2026-10-28T03:50:47,whatsapp,Can someone from support get back to me?,open
+T571,9876510052,2026-11-10T00:53:02,email,Please share the status of my shipment.,open
+T572,9876510131,2026-09-16T00:33:41,email,Please share the status of my shipment.,open
+T573,9876510116,2026-10-17T14:54:45,whatsapp,I need help with an item in my order.,closed
+T574,9876510132,2026-10-28T00:53:24,email,Could you check the latest update on my order?,closed
+T575,9876510008,2026-09-14T06:19:05,whatsapp,Can someone from support get back to me?,open
+T576,9876510143,2026-09-18T07:08:52,whatsapp,I would like help with a return request.,open
+T577,9876510092,2026-11-26T22:53:19,email,Could you check the latest update on my order?,closed
+T578,9876510003,2026-11-16T15:06:34,whatsapp,Please help me with a delivery update.,open
+T579,9876510026,2026-11-03T04:37:45,email,I would like help with a return request.,closed
+T580,9876510086,2026-10-18T23:33:59,whatsapp,I would like help with a return request.,closed
+T581,9876510059,2026-11-14T02:54:47,whatsapp,I need help with an item in my order.,open
+T582,9876510099,2026-10-18T16:49:59,email,I received the wrong product.,closed
+T583,9876510111,2026-09-23T17:39:54,whatsapp,Could you check the latest update on my order?,closed
+T584,9876510129,2026-09-02T18:16:05,email,My parcel has not arrived yet.,open
+T585,9876510049,2026-10-02T11:31:27,email,Could you check the latest update on my order?,open
+T586,9876510016,2026-11-09T17:05:08,email,I need help with an item in my order.,closed
+T587,9876510089,2026-10-27T21:27:10,whatsapp,I received the wrong product.,open
+T588,9876510062,2026-09-20T18:59:41,whatsapp,Could you check the latest update on my order?,closed
+T589,9876510095,2026-09-05T22:40:32,email,I would like help with a return request.,open
+T590,9876510081,2026-09-22T02:08:10,whatsapp,I would like help with a return request.,open
+T591,9876510016,2026-10-25T07:38:06,email,I need help with an item in my order.,closed
+T592,9876510137,2026-11-07T06:10:25,whatsapp,I received the wrong product.,open
+T593,9876510020,2026-11-22T08:09:20,email,Could you check the latest update on my order?,closed
+T594,9876510015,2026-10-28T07:59:50,email,I would like help with a return request.,closed
+T595,9876510035,2026-10-23T18:27:51,email,I would like help with a return request.,open
+T596,9876510022,2026-09-21T13:27:41,whatsapp,My parcel has not arrived yet.,open
+T597,9876510078,2026-09-27T06:10:36,email,Please help me with a delivery update.,open
+T598,9876510106,2026-09-06T07:23:46,email,Could you check the latest update on my order?,closed
+T599,9876510057,2026-10-31T23:48:04,whatsapp,Can someone from support get back to me?,open
+T600,9876510057,2026-10-19T07:05:45,whatsapp,I received the wrong product.,open
+T601,9876510150,2026-09-16T14:31:52,whatsapp,I received the wrong product.,open
+T602,9876510099,2026-10-23T09:36:39,whatsapp,Could you check the latest update on my order?,open
+T603,9876510126,2026-11-26T16:59:21,email,I would like help with a return request.,open
+T604,9876510126,2026-09-26T17:47:42,whatsapp,Could you check the latest update on my order?,open
+T605,9876510046,2026-09-04T03:24:35,email,Could you check the latest update on my order?,open
+T606,9876510045,2026-10-05T15:45:01,email,Can someone from support get back to me?,open
+T607,9876510174,2026-09-18T00:57:18,email,I would like help with a return request.,open
+T608,9876510134,2026-11-18T07:39:18,whatsapp,My parcel has not arrived yet.,closed
+T609,9876510098,2026-11-01T10:48:47,email,My parcel has not arrived yet.,open
+T610,9876510146,2026-09-10T11:20:28,whatsapp,Can someone from support get back to me?,closed
+T611,9876510145,2026-11-08T10:18:07,whatsapp,I received the wrong product.,open
+T612,9876510154,2026-09-10T01:00:05,email,I received the wrong product.,open
+T613,9876510172,2026-09-26T16:43:48,whatsapp,My parcel has not arrived yet.,open
+T614,9876510089,2026-10-13T13:07:23,whatsapp,Please share the status of my shipment.,closed
+T615,9876510132,2026-10-16T04:57:22,email,Please share the status of my shipment.,open
+T616,9876510088,2026-11-22T04:21:25,whatsapp,Please share the status of my shipment.,open
+T617,9876510078,2026-11-04T01:33:45,whatsapp,Can someone from support get back to me?,closed
+T618,9876510026,2026-11-16T04:25:10,whatsapp,Can someone from support get back to me?,open
+T619,9876510037,2026-10-05T20:46:29,whatsapp,My parcel has not arrived yet.,open
+T620,9876510168,2026-11-25T19:16:37,email,I would like help with a return request.,closed

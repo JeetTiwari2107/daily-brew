@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "title": "A little extra for your next pour",
+  "message": "Save 10% with code BREW10 on your order.",
+  "code": "BREW10",
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-31"
+}

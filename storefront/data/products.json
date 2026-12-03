@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "id": "classic-cold-brew",
+      "name": "Daily Brew Classic Cold Brew",
+      "file": "classic-cold-brew.json"
+    },
+    {
+      "id": "hazelnut-cold-brew",
+      "name": "Daily Brew Hazelnut Cold Brew",
+      "file": "hazelnut-cold-brew.json"
+    },
+    {
+      "id": "coffee-beans",
+      "name": "Daily Brew Coffee Beans, 250 g",
+      "file": "coffee-beans.json"
+    }
+  ]
+}

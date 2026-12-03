@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Ask Brew Buddy | Daily Brew</title>
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <script src="/support.js?v=3" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="page-width header-inner">
+      <a class="brand" href="/" aria-label="Daily Brew home">Daily Brew</a>
+      <a class="header-support" href="/">Back to products</a>
+    </div>
+  </header>
+  <main class="page-width support-page">
+    <section class="support-intro panel" aria-labelledby="support-title">
+      <p class="eyebrow">Daily Brew customer care</p>
+      <h1 id="support-title">Ask Brew Buddy</h1>
+      <p>Ask about our products, brewing, storage, or delivery. Brew Buddy answers from the Daily Brew knowledge base.</p>
+      <p class="demo-note">This is a fictional local demo. Please do not enter personal details, phone numbers, or order information. For order-specific help, contact the support team.</p>
+    </section>
+    <section class="chat-panel panel" aria-label="Brew Buddy chat">
+      <div class="suggested-questions" aria-label="Suggested questions">
+        <button type="button" data-question="How should I store coffee beans?">Storing coffee beans</button>
+        <button type="button" data-question="How do I make cold brew at home?">Making cold brew</button>
+        <button type="button" data-question="When will my order arrive?">Delivery times</button>
+      </div>
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+        <p class="chat-bubble chat-bubble--assistant">Hi! I can help with Daily Brew product and policy questions. What would you like to know?</p>
+      </div>
+      <p id="chat-status" class="status-text" role="status" aria-live="polite"></p>
+      <p class="demo-note">Please do not share personal details such as phone numbers or order numbers. This is a demo assistant and answers only from Daily Brew's FAQ.</p>
+      <form id="chat-form" class="chat-form">
+        <label for="chat-input">Your question</label>
+        <div class="chat-controls">
+          <input id="chat-input" name="question" maxlength="500" autocomplete="off" required placeholder="Ask about coffee, storage, or delivery">
+          <button id="chat-send" type="submit">Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="page-width"><p>Replies use the project knowledge base. Order lookup and order changes are not available in this chat.</p></div></footer>
+</body>
+</html>

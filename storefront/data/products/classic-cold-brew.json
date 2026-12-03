@@ -1,0 +1,38 @@
+{
+  "id": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew, 200 ml x 6 pack",
+  "subtitle": "Smooth cold brew, ready to pour.",
+  "size": "Six 200 ml bottles",
+  "price_inr": 540,
+  "mrp_inr": 600,
+  "benefits": [
+    "Brewed with coffee and cold water.",
+    "Six individual bottles are easy to chill and share.",
+    "Serve chilled, over ice, or with milk or water."
+  ],
+  "ingredients": "Water and coffee.",
+  "serving": "Enjoy chilled. Pour over ice, or add water or milk to taste.",
+  "faqs": [
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "One 200 ml bottle has about 150 mg caffeine."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep it refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "question": "How do I serve cold brew?",
+      "answer": "Serve it chilled, over ice, or with water or milk."
+    },
+    {
+      "question": "When will my order arrive?",
+      "answer": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code."
+    }
+  ],
+  "reviews": [
+    { "text": "Easy to pour over ice when I want a cold coffee.", "author": "Sample review" },
+    { "text": "The small bottles are convenient to keep chilled.", "author": "Sample review" },
+    { "text": "I like adding a splash of milk.", "author": "Sample review" }
+  ]
+}

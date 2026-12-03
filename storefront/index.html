@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Daily Brew | Cold Brew</title>
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <script src="/banner.js?v=3" defer></script>
+  <script src="/app.js?v=3" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="page-width header-inner">
+      <a class="brand" href="/" aria-label="Daily Brew home">Daily Brew</a>
+      <a class="header-support" href="/support.html">Ask Brew Buddy</a>
+    </div>
+  </header>
+
+  <main class="page-width">
+    <aside id="offer-banner" class="offer-banner" aria-labelledby="offer-title" hidden>
+      <div>
+        <p class="offer-kicker">A little extra for your next pour</p>
+        <h2 id="offer-title">A Daily Brew offer</h2>
+        <p id="offer-message"></p>
+      </div>
+      <p class="offer-code">Code <strong id="offer-code"></strong></p>
+      <p id="offer-dates" class="offer-dates"></p>
+    </aside>
+    <p id="offer-status" class="status-text" role="status" aria-live="polite"></p>
+    <p id="demo-date" class="status-text" hidden></p>
+
+    <section class="product-section" aria-labelledby="product-title">
+      <div class="product-picker">
+        <label for="product-select">Choose a product</label>
+        <select id="product-select" name="product" disabled>
+          <option>Loading products...</option>
+        </select>
+      </div>
+      <p id="product-status" class="status-text" role="status" aria-live="polite"></p>
+
+      <div class="product-hero">
+        <div class="product-art" aria-hidden="true">
+          <div class="bottle" id="bottle-visual">
+            <div class="bottle-cap"></div>
+            <div class="bottle-label"><span>DAILY</span><strong>BREW</strong><small>COLD BREW</small></div>
+          </div>
+          <div class="bean-bag" id="bean-bag-visual" hidden>
+            <div class="bean-bag-seal"></div>
+            <div class="bean-bag-label"><span>DAILY</span><strong>BREW</strong><small>COFFEE BEANS</small></div>
+          </div>
+          <p class="art-caption" id="art-caption">Brewed cold. Served your way.</p>
+        </div>
+        <div class="product-copy">
+          <p class="eyebrow" id="product-eyebrow">Cold brew, ready to pour.</p>
+          <h1 id="product-title">Daily Brew Classic Cold Brew</h1>
+          <p id="product-subtitle" class="product-subtitle"></p>
+          <p id="product-size" class="product-size"></p>
+          <div class="price-row">
+            <strong id="product-price" class="price"></strong>
+            <del id="product-mrp" class="mrp"></del>
+          </div>
+          <ul id="product-benefits" class="benefit-list"></ul>
+          <p id="product-demo-note" class="demo-note" hidden></p>
+          <a class="support-button" href="/support.html">Questions? Chat with Brew Buddy</a>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <section class="detail-card" aria-labelledby="ingredients-title">
+          <p class="eyebrow" id="ingredients-kicker">In the bottle</p>
+          <h2 id="ingredients-title">Ingredients</h2>
+          <p id="product-ingredients"></p>
+        </section>
+        <section class="detail-card" aria-labelledby="serving-title">
+          <p class="eyebrow">Make it yours</p>
+          <h2 id="serving-title">How to serve</h2>
+          <p id="product-serving"></p>
+        </section>
+      </div>
+
+      <section class="content-section" aria-labelledby="faq-title">
+        <p class="eyebrow">Good to know</p>
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div id="product-faqs" class="faq-list"></div>
+      </section>
+
+      <section class="content-section reviews-section" aria-labelledby="reviews-title">
+        <p class="eyebrow">Notes from the table</p>
+        <h2 id="reviews-title">Customer reviews</h2>
+        <p class="sample-note">Sample review copy for this take-home demo.</p>
+        <div id="product-reviews" class="review-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width">
+      <p>Local assignment demo. Verify product details and offer dates before any live use.</p>
+    </div>
+  </footer>
+</body>
+</html>

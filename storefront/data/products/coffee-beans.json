@@ -1,0 +1,52 @@
+{
+  "id": "coffee-beans",
+  "name": "Daily Brew Coffee Beans, 250 g",
+  "subtitle": "Whole beans for your everyday coffee.",
+  "size": "One 250 g pack",
+  "price_inr": 399,
+  "mrp_inr": null,
+  "art": "coffee-bag",
+  "art_caption": "Coffee beans. Brew your way.",
+  "benefits": [
+    "A 250 g pack of coffee beans.",
+    "Store in an airtight container away from sunlight.",
+    "Use within 4 weeks of opening."
+  ],
+  "ingredients": "Coffee beans. Confirm the product label before publishing.",
+  "serving": "Grind before brewing and choose a grind size to suit your brewing method.",
+  "faqs": [
+    {
+      "question": "What is the pack size and price?",
+      "answer": "The sample product is a 250 g pack priced at Rs 399."
+    },
+    {
+      "question": "How should I store the beans?",
+      "answer": "Store coffee beans in an airtight container away from sunlight."
+    },
+    {
+      "question": "How long should I use them after opening?",
+      "answer": "Use within 4 weeks of opening."
+    },
+    {
+      "question": "What grind size should I use?",
+      "answer": "Choose a grind size to suit your brewing method. This demo does not specify a grind size."
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Sample review text for the product page layout.",
+      "author": "Sample review"
+    },
+    {
+      "text": "Example review content, not a customer testimonial.",
+      "author": "Sample review"
+    },
+    {
+      "text": "Placeholder review for this fictional demo product.",
+      "author": "Sample review"
+    }
+  ],
+  "demo_note": "Fictional demo product. Price Rs 399 is from the sample data. Confirm the label, grind guidance, and reviews before publishing.",
+  "eyebrow": "Whole beans, your way.",
+  "ingredients_kicker": "In the pack"
+}

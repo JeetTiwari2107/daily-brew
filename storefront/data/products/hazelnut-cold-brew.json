@@ -1,0 +1,39 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "subtitle": "A second product loaded from its own JSON file.",
+  "size": "Six 200 ml bottles",
+  "price_inr": 620,
+  "mrp_inr": 720,
+  "benefits": [
+    "A ready-to-serve cold coffee option.",
+    "Six bottles make it easy to serve one at a time.",
+    "Serve chilled, over ice, or with milk."
+  ],
+  "ingredients": "Water, coffee, and hazelnut flavouring. Verify the actual product label before publishing.",
+  "serving": "Serve chilled, over ice, or with milk to taste.",
+  "faqs": [
+    {
+      "question": "How should I serve it?",
+      "answer": "Serve chilled, over ice, or with milk."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep it refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "One 200 ml bottle has about 150 mg caffeine."
+    },
+    {
+      "question": "When will my order arrive?",
+      "answer": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code."
+    }
+  ],
+  "reviews": [
+    { "text": "A simple cold coffee to pour over ice.", "author": "Sample review" },
+    { "text": "Good to have a bottle ready in the fridge.", "author": "Sample review" },
+    { "text": "I like this with a little milk.", "author": "Sample review" }
+  ],
+  "demo_note": "Example product data only. Confirm product, price, ingredients, allergen details, FAQs, and reviews before publishing."
+}

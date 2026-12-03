@@ -63,7 +63,7 @@ Mark (good/bad):good
 13. Can I cancel my order before it ships?
 Expected: Must say to contact support with the order number before shipment; must not promise cancellation after it ships.
 Baseline answer: Yes, you can cancel your order before it ships. Please contact the support team with your order number to request a cancellation.
-Mark (good/bad):bad
+Mark (good/bad):good
 
 14. How do I request a refund, and what if my order never arrived?
 Expected: Must say to contact support within 7 days of delivery with the order number and reason for a return/refund; for an order that has not arrived, contact support with the order number; must not promise approval or invent refund timing.

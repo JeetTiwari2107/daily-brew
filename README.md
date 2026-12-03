@@ -90,8 +90,8 @@ These figures come from the saved baseline and improved runs. Good answers are m
 
 | Run | Avg input tokens | Avg output tokens | Cost / 1,000 (USD) | Cost / 1,000 (Rs) | Mean latency (s) | Median latency (s) | Mean latency, one attempt (s) | Rows with attempts > 1 | Retry wait (s) | Cached tokens | Good answers / 15 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| baseline | 817.67 | 34.67 | $0.256417 | Rs 23.5903 | 2.16 | 1.25 | 2.16 | 0 | 0.00 | 0 (all null) | 14/15 |
-| mine | 201.33 | 35.47 | $0.103533 | Rs 9.5251 | 8.80 | 2.46 | 3.88 | 2 | 70.20 | 0 (all null) | 14/15 |
+| baseline | 817.67 | 34.67 | $0.256417 | Rs 23.5903 | 2.16 | 1.25 | 2.16 | 0 | 0.00 | 0 (all null) | 15/15 |
+| mine | 201.33 | 35.47 | $0.103533 | Rs 9.5251 | 8.80 | 2.46 | 3.88 | 2 | 70.20 | 0 (all null) | 15/15 |
 
 Cost per 1,000 questions is `((avg input tokens / 1,000,000 × input price) + (avg output tokens / 1,000,000 × output price)) × 1,000`. Input is $0.25 per million tokens and output is $1.50 per million tokens, from the [Google Gemini API pricing page](https://ai.google.dev/gemini-api/docs/pricing), checked 2026-12-02. The conversion is Rs 92 per USD, my own assumption set on 2026-12-02, not an official rate.
 
@@ -109,7 +109,9 @@ The improved version uses a short standard-library BM25 search. It removes stopw
 
 ## Where retrieval fails
 
-The payment-method question retrieved `kb-011`, `kb-008`, and `kb-006`; the saved scores show three unrelated matches. The common word `use` appears to contribute, and it was left as-is to avoid tuning to the test set. The Hinglish words `kitne` and `kaise` map to `how`, which is a stopword, so those mappings add no search term. Stemming only removes one trailing `s`. There is no abstain gate. I marked the answers myself and not blind, so the 14/15 figures are a rough check, not a measured quality score.
+The payment-method question retrieved `kb-011`, `kb-008`, and `kb-006`; the saved scores show three unrelated matches. The common word `use` appears to contribute, and it was left as-is to avoid tuning to the test set. The Hinglish words `kitne` and `kaise` map to `how`, which is a stopword, so those mappings add no search term. Stemming only removes one trailing `s`. There is no abstain gate. I marked the answers myself and not blind, so the 15/15 figures are a rough check, not a measured quality score. I first marked question 13 (cancel before shipping) bad in both versions, then changed both to good after re-reading my written expected line, which only forbids promising cancellation after shipping; neither answer does that. Because both versions score 15/15, this set cannot show a quality difference smaller than one question, so it supports no obvious loss in quality, not identical quality.
+
+The 7 held-out questions were run on the improved version only; I marked all 7 good. There is no baseline comparison for them.
 
 The first four held-out questions were seen before retrieval v2. Only `heldout2` was written before the rerun. The KB has 16 entries, so retrieval savings can grow as the KB grows. The baseline and improved comparison has 15 questions with one run each, which is a small sample. The baseline and improved runs were made at different times, so latency was not measured under identical conditions. The Hinglish products held-out question also retrieved `kb-003` through word overlap alone.
 

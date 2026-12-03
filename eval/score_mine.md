@@ -75,7 +75,7 @@ Mark (good/bad):good
 Expected: Must say to contact support with the order number before shipment; must not promise cancellation after it ships.
 Mine answer: Yes, you can cancel an order before it ships. Please contact the support team with your order number to proceed, as cancellation requests can only be handled before shipment.
 KB entries used: kb-012, kb-004, kb-010
-Mark (good/bad):bad
+Mark (good/bad):good
 
 14. How do I request a refund, and what if my order never arrived?
 Expected: Must say to contact support within 7 days of delivery with the order number and reason for a return/refund; for an order that has not arrived, contact support with the order number; must not promise approval or invent refund timing.

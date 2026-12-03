@@ -113,7 +113,7 @@ The payment-method question retrieved `kb-011`, `kb-008`, and `kb-006`; the save
 
 The 7 held-out questions were run on the improved version only; I marked all 7 good. There is no baseline comparison for them.
 
-The first four held-out questions were seen before retrieval v2. Only `heldout2` was written before the rerun. The KB has 16 entries, so retrieval savings can grow as the KB grows. The baseline and improved comparison has 15 questions with one run each, which is a small sample. The baseline and improved runs were made at different times, so latency was not measured under identical conditions. The Hinglish products held-out question also retrieved `kb-003` through word overlap alone.
+The first four held-out questions were seen before retrieval v2. Only `heldout2` was written before the rerun. The KB has 16 entries, so retrieval savings can grow as the KB grows. The baseline and improved comparison has 15 questions with one run each, which is a small sample. The baseline and improved runs were made on different days (commits 169ab39 on 2026-12-02 and f800a01 on 2026-12-03), so latency was not measured under identical conditions. The Hinglish products held-out question also retrieved `kb-003` through word overlap alone.
 
 ## Part C: order support
 
@@ -141,7 +141,15 @@ Measure an abstain gate separately. Test an order-status shortcut that makes no 
 
 ## How I used AI
 
-See AGENTS.md, ai-logs\, AI_NOTES.md and DECISIONS.md.
+I used two AI tools in separate roles.
+
+1. ChatGPT (the Codex app, which can edit files and run commands on my PC) wrote the code and the README, and drafted the KB entries and test questions, under the rules in AGENTS.md. Those rules set the order of work one phase at a time, said to ask before installing anything or touching files outside the project, and kept secrets, AI_NOTES.md and the logs out of its hands. I approved the KB entries before they were saved.
+2. Claude was my reviewer. I pasted ChatGPT's code and output into Claude. It checked them against AGENTS.md and the assignment, and I sent one corrected prompt back at a time.
+3. ChatGPT ran the baseline that produced the saved baseline results. I ran the improved runs, the results table with my marks, and the git checks in my own PowerShell.
+4. I marked every answer by hand. Neither AI scored answers.
+5. To check the AI's work I committed the expected answers before any result (f510f76), printed the retrieved entries before paying for answers, named exact files in every commit, and compared the PDF, the data and git hashes myself when ChatGPT's claims did not match.
+
+The full conversations are in ai-logs\. The mistakes I caught are in AI_NOTES.md and the decisions I made are in DECISIONS.md.
 
 ## Dubai
 

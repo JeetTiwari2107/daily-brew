@@ -1,1 +1,1 @@
-Included: the Codex sessions. Not included: review sessions with Claude and Antigravity. Local folder paths were replaced with <user>. Nothing else was edited.
+Included: the Codex session chatgpt-setup-and-baseline.txt and the Claude review session claude-prompting.txt. Antigravity's review session is not included. Local folder paths were replaced with <user>.

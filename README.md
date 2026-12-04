@@ -118,4 +118,4 @@ I used two AI tools in separate roles.
 
 I also used Antigravity for a read-only review of the finished repo (tests, secret scan, README check). The storefront and customer chat were built after the main work as extras; Part C is my chosen part.
 
-The Codex session logs are in ai-logs\. I also used Claude as a second reviewer of ChatGPT's output and Antigravity for a read-only review of the finished repo; those review sessions are not included in ai-logs. Local folder paths in the logs were replaced with <user>. The mistakes I caught are in `AI_NOTES.md` and the decisions I made are in `DECISIONS.md`.
+Included in ai-logs: the Codex session chatgpt-setup-and-baseline.txt and the Claude review session claude-prompting.txt. Antigravity's review session is not included. Local folder paths were replaced with <user>. The mistakes I caught are in AI_NOTES.md and the decisions I made are in DECISIONS.md.

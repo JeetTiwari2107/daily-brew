@@ -162,13 +162,18 @@ class StorefrontHandler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         if not self._valid_host():
-            # Drain a bounded body before closing so clients do not see a TCP reset.
+            # Consume the complete bounded body before closing the rejected request.
+            self.close_connection = True
             try:
-                length = int(self.headers.get("Content-Length", "0"))
+                remaining = int(self.headers.get("Content-Length", "0"))
             except ValueError:
-                length = 0
-            if 0 < length <= 4096:
-                self.rfile.read(length)
+                remaining = 0
+            if 0 < remaining <= 4096:
+                while remaining:
+                    chunk = self.rfile.read(remaining)
+                    if not chunk:
+                        break
+                    remaining -= len(chunk)
             self._send_json(403, {"error": "Forbidden host"})
             return
         if self._path() != "/api/chat":

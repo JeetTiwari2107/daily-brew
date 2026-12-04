@@ -76,6 +76,12 @@ class SupportRequestHandler(BaseHTTPRequestHandler):
         return host in allowed
 
     def _method_not_allowed(self):
+        try:
+            length = int(self.headers.get("Content-Length", "0"))
+        except ValueError:
+            length = 0
+        if 0 < length <= 4096:
+            self.rfile.read(length)
         if not self._valid_host():
             self._send_json(403, {"error": "Forbidden host"})
         else:

@@ -155,6 +155,25 @@ class CombinedServerTests(unittest.TestCase):
         result = json.loads(body.decode("utf-8"))
         self.assertEqual(result["orders"][0]["order_id"], "DB10233")
 
+    def test_order_search_exception_returns_generic_500(self):
+        with patch.object(
+            local_server.orders_server.SupportRequestHandler,
+            "_handle_search",
+            side_effect=RuntimeError("private traceback detail"),
+        ):
+            with self.assertRaises(HTTPError) as caught:
+                urlopen(
+                    self.base_url + "/orders/api/search?q=9876500011",
+                    timeout=5,
+                )
+        error = caught.exception
+        self.assertEqual(error.code, 500)
+        self.assert_security_headers(error)
+        body = error.read().decode("utf-8")
+        self.assertEqual(json.loads(body), {"error": "Internal server error"})
+        self.assertNotIn("traceback", body.lower())
+        self.assertNotIn("private traceback detail", body)
+
     def test_non_allowlisted_paths_return_404(self):
         for path in ("/local_server.py", "/orders_tool/server.py", "/data/"):
             with self.subTest(path=path):

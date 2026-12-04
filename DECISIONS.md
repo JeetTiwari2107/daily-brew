@@ -177,7 +177,7 @@ Each item is a time I rejected, changed or overruled an AI suggestion, or made a
 25. Removed local paths from the AI logs, and checked secrets myself
    - Date: 2026-12-04
    - AI suggestion: ChatGPT's scrub missed one spelling of my username, and it correctly refused to open .env for the key scan.
-   - My choice: replace my folder paths with <user> in ai-logs only, fix the missed spelling by hand, and run the key scan myself over every file, with both keys from .env checked and no hits. I recorded the replacement in ai-logs\README.txt.
+   - My choice: replace my folder paths with `<user>` in ai-logs only, fix the missed spelling by hand, and run the key scan myself over every file, with both keys from .env checked and no hits. I recorded the replacement in ai-logs\README.txt.
    - Why: AGENTS.md says to remove local paths and secrets before pushing, and the AI should not read .env.
    - How I caught it: my path scan still printed a hit, so I traced the spelling.
 

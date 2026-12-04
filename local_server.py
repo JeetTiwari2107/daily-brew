@@ -78,24 +78,27 @@ class CombinedHandler(
             return self._redirect_orders_root()
 
         if path.startswith("/orders/"):
-            self._rewrite_order_path()
-            parsed = urlsplit(self.path)
-            if parsed.path in orders_server.STATIC_FILES:
-                body, content_type = orders_server.STATIC_FILES[parsed.path]
-                return orders_server.SupportRequestHandler._send(
-                    self, 200, body, content_type
+            try:
+                self._rewrite_order_path()
+                parsed = urlsplit(self.path)
+                if parsed.path in orders_server.STATIC_FILES:
+                    body, content_type = orders_server.STATIC_FILES[parsed.path]
+                    return orders_server.SupportRequestHandler._send(
+                        self, 200, body, content_type
+                    )
+                if parsed.path == "/api/search":
+                    return orders_server.SupportRequestHandler._handle_search(
+                        self, parse_qs(parsed.query, keep_blank_values=True)
+                    )
+                if parsed.path == "/api/tickets":
+                    return orders_server.SupportRequestHandler._handle_tickets(
+                        self, parse_qs(parsed.query, keep_blank_values=True)
+                    )
+                return orders_server.SupportRequestHandler._send_json(
+                    self, 404, {"error": "Not found"}
                 )
-            if parsed.path == "/api/search":
-                return orders_server.SupportRequestHandler._handle_search(
-                    self, parse_qs(parsed.query, keep_blank_values=True)
-                )
-            if parsed.path == "/api/tickets":
-                return orders_server.SupportRequestHandler._handle_tickets(
-                    self, parse_qs(parsed.query, keep_blank_values=True)
-                )
-            return orders_server.SupportRequestHandler._send_json(
-                self, 404, {"error": "Not found"}
-            )
+            except Exception:
+                return self._send_json(500, {"error": "Internal server error"})
 
         return storefront_server.StorefrontHandler.do_GET(self)
 

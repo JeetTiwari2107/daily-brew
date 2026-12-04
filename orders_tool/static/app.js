@@ -159,7 +159,7 @@ async function performSearch(value, triggerButton, scrollResults = false) {
   button.disabled = true;
   searchStatus.textContent = "Searching orders...";
   try {
-    const data = await fetchJson(`/api/search?q=${encodeURIComponent(query)}`);
+    const data = await fetchJson(`api/search?q=${encodeURIComponent(query)}`);
     setDemoDate(data.today);
     renderSearch(data);
     searchStatus.textContent = "Search complete.";
@@ -267,7 +267,7 @@ async function loadTickets(offset, append, triggerButton) {
   button.disabled = true;
   ticketStatus.textContent = "Loading open tickets...";
   try {
-    const data = await fetchJson(`/api/tickets?offset=${offset}&limit=20`);
+    const data = await fetchJson(`api/tickets?offset=${offset}&limit=20`);
     setDemoDate(data.today);
     ticketTotal = data.total;
     if (!append) {

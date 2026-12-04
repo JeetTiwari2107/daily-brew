@@ -59,9 +59,6 @@ Each item is a time I rejected, changed or overruled an AI suggestion, or made a
    - Date: 2026-12-02
    - AI suggestion: ChatGPT proposed keyword lines for kb-006 to kb-010.
    - My choice: no keyword lines. All Hinglish handling sits in one synonym map in the code.
-   - Why: the five given entries must stay word for word,
-
-   (end of item 8)
    - Why: the five given entries must stay word for word, so keywords on only some entries would be uneven. The baseline sends the full file text, so keywords would also change its token count.
    - How I caught it: I read the proposal before approving it.
 

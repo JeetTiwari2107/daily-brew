@@ -24,15 +24,16 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 | What | Command | URL |
 | --- | --- | --- |
+| Local demo: storefront, customer chat and orders | `python local_server.py` | `http://127.0.0.1:8000/`<br>`http://127.0.0.1:8000/support.html`<br>`http://127.0.0.1:8000/orders` |
 | Part B baseline (15 Gemini calls) | `python baseline.py` | — |
 | Part B improved (15 Gemini calls) | `python brewbuddy.py` | — |
 | One improved question (1 Gemini call) | `python brewbuddy.py --one "question"` | — |
 | Improved held-out run (7 Gemini calls) | `python brewbuddy.py --heldout` | — |
 | Part B results after hand marking | `python aggregate.py` | — |
 | Generate deterministic Part C data | `python orders_tool\gen_orders.py` | — |
-| Part C order tool | `python orders_tool\server.py --today 2026-11-28 --port 8000` | `http://127.0.0.1:8000/` |
-| Storefront and customer chat | `python storefront\server.py` | `http://127.0.0.1:8001/` |
-| Offline suites | `python -m unittest discover -s storefront -v`; `python -m unittest discover -s orders_tool -v`; `node --test storefront/test_banner.js` | — |
+| Standalone order tool (alternative) | `python orders_tool\server.py --today 2026-11-28 --port 8000` | `http://127.0.0.1:8000/` |
+| Standalone storefront and chat (alternative) | `python storefront\server.py` | `http://127.0.0.1:8001/` |
+| Offline suites | `python -m unittest discover -s storefront -v`; `python -m unittest discover -s orders_tool -v`; `python -m unittest -v test_local_server`; `node --test storefront/test_banner.js` | — |
 
 The Part B commands use Gemini. The three full-run commands overwrite `results_baseline.json`, `results_mine.json`, and `results_mine_heldout.json`, respectively. The results below are from committed runs `169ab39` (baseline) and `f800a01` (improved). `python aggregate.py` needs score sheets marked `good` or `bad`; use `python aggregate.py --skip-marks` to omit marks.
 
@@ -83,7 +84,7 @@ The local support tool searches a customer's orders by phone, order ID, or AWB. 
 
 A shipped order is flagged when its `created_at` date is more than seven days before the selected demo date. `created_at` is used as the ship-date proxy because there is no ship date. Exactly seven days is not flagged. The demo date is `2026-11-28` because the sample data ends on `2026-11-26`, and that date makes DB10231 overdue. Phone numbers with spaces, dashes, `+91`, or a leading `0` are cleaned; order IDs and AWBs match in any case.
 
-The storefront suite has 16 Python tests and the Node banner-date suite has 5 tests; the order-tool suite has 32 tests. Run the commands in Quick start. Tests print query plans showing indexed search by order ID, AWB, and customer phone. The phone query uses a small temporary sort for the `order_id` tie-break. SQLite has an order ID primary key, an AWB index, and a composite `(customer_phone, created_at)` index. `shipped_overdue` has no `(status, created_at)` index and would scan at 1 lakh orders. Suggested replies and the overdue list are recomputed per request; precompute them at scale.
+The storefront suite has 16 Python tests, the Node banner-date suite has 5 tests, the order-tool suite has 32 tests, and the single-server suite has 12 tests. Run the commands in Quick start. Tests print query plans showing indexed search by order ID, AWB, and customer phone. The phone query uses a small temporary sort for the `order_id` tie-break. SQLite has an order ID primary key, an AWB index, and a composite `(customer_phone, created_at)` index. `shipped_overdue` has no `(status, created_at)` index and would scan at 1 lakh orders. Suggested replies and the overdue list are recomputed per request; precompute them at scale.
 
 ## Limitations
 
@@ -118,4 +119,4 @@ I used two AI tools in separate roles.
 
 I also used Antigravity for a read-only review of the finished repo (tests, secret scan, README check). The storefront and customer chat were built after the main work as extras; Part C is my chosen part.
 
-Included in ai-logs: the Codex session chatgpt-setup-and-baseline.txt and the Claude review session claude-prompting.txt. Antigravity's review session is not included. Local folder paths were replaced with <user>. The mistakes I caught are in AI_NOTES.md and the decisions I made are in DECISIONS.md.
+Included in ai-logs: the Codex session chatgpt-setup-and-baseline.txt and the Claude review session claude-prompting.txt. Antigravity's review session is not included. Local folder paths were replaced with <user>. The Claude log was copied from my chat shortly before the push, so its last messages may be missing. The mistakes I caught are in AI_NOTES.md and the decisions I made are in DECISIONS.md.

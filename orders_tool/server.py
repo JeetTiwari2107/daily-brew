@@ -28,6 +28,7 @@ CONTENT_SECURITY_POLICY = (
 class SupportServer(ThreadingHTTPServer):
     daemon_threads = True
     allow_reuse_address = True
+    request_queue_size = 32
 
     def __init__(self, address, handler, today):
         self.today_date = flags._parse_today(today)

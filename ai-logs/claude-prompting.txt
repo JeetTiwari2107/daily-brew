@@ -2548,7 +2548,7 @@ baseline.py, brewbuddy.py, aggregate.py or the CSVs. Standard library only, Pyth
      empty. No web page yet.
    - If you ever write a database file, add it to .gitignore; by default use memory only.
 2. Create orders_tool\test_orders_db.py with unittest. Tests: row count is 1,000; the
-   phone forms 555-0100, "+91 98765 00011", "98765-00011" and "09876500011" all return
+   phone forms 555-0100, "555-0100", "555-0101" and "555-0102" all return
    the same orders; phone 555-0100 returns exactly DB10233 then DB10231; searching
    DB10233 (and lowercase db10233) and AWB DL883201 return the same two orders;
    DB10233 has NULL courier and awb; an unknown id, an empty string and a 9-digit number

@@ -1,1 +1,1 @@
-Included: the Codex session chatgpt-setup-and-baseline.txt and the Claude review session claude-prompting.txt. Antigravity's review session is not included. Local folder paths were replaced with <user>.
+Included: the Codex session chatgpt-setup-and-baseline.txt and the Claude review session claude-prompting.txt. The Claude log was copied from my chat shortly before the push, so its last messages may be missing. Not included: Antigravity's review session. Local folder paths were replaced with <user>. Also replaced 3 phone-number-like strings with dummy values.

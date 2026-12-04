@@ -36,7 +36,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 The Part B commands use Gemini. The three full-run commands overwrite `results_baseline.json`, `results_mine.json`, and `results_mine_heldout.json`, respectively. The results below are from committed runs `169ab39` (baseline) and `f800a01` (improved). `python aggregate.py` needs score sheets marked `good` or `bad`; use `python aggregate.py --skip-marks` to omit marks.
 
-The order server keeps running until Ctrl+C. Its default demo date is `2026-11-28`; `--today YYYY-MM-DD` changes it. The storefront can select a product with `?product=coffee-beans` and preview the offer with `?today=2026-12-10`. Invalid `today` values are ignored.
+The order server keeps running until Ctrl+C. Its default demo date is `2026-11-28`; `--today YYYY-MM-DD` changes it. The storefront can select a product with `?product=coffee-beans` and preview the offer with `?today=2026-12-10`. Invalid `today` values are ignored. If tests fail with HTTP 400 on localhost behind a proxy, set `NO_PROXY=127.0.0.1,localhost`. If python opens the Microsoft Store, use `py -3.10`.
 
 ## Part B setup
 
@@ -103,7 +103,7 @@ The following provider statements were checked against the linked official pages
 
 - Rate limits: Google says, “Rate limits are applied per project, not per API key.” Source: https://ai.google.dev/gemini-api/docs/rate-limits (retrieved 2026-12-04). The page says actual limits vary by model and tier and can be viewed in AI Studio. No claim is made that another key adds quota.
 - Unpaid-service data use: the terms say Google uses submitted content and generated responses to “provide, improve, and develop Google products and services and machine learning technologies.” Source: https://ai.google.dev/gemini-api/terms (retrieved 2026-12-04). The terms warn, “Do not submit sensitive, confidential, or personal information to the Unpaid Services.”
-- Medical and age restrictions: the terms say “18 years of age or older to use the APIs” and restrict clients “likely to be accessed by individuals under the age of 18.” They also prohibit use “to provide medical advice.” Source: https://ai.google.dev/gemini-api/terms (retrieved 2026-12-04). These terms apply to this provider integration; Brew Buddy's safety routing does not change them. These terms apply to this provider integration; Brew Buddy's medical-safety routing does not change the terms.
+- Medical and age restrictions: the terms say “18 years of age or older to use the APIs” and restrict clients “likely to be accessed by individuals under the age of 18.” They also prohibit use “to provide medical advice.” Source: https://ai.google.dev/gemini-api/terms (retrieved 2026-12-04). These terms apply to this provider integration; Brew Buddy's safety routing does not change them.
 - Pricing: the Standard `gemini-3.1-flash-lite` table lists input at $0.25 and output at $1.50 per million tokens, with thinking tokens included in output. Source: https://ai.google.dev/gemini-api/docs/pricing (retrieved 2026-12-04). Prices and model access can change; current account-specific limits remain unverified here.
 
 ## How I used AI
@@ -116,4 +116,6 @@ I used two AI tools in separate roles.
 4. I marked every answer by hand. Neither AI scored answers.
 5. To check the AI's work I committed the expected answers before any result (`f510f76`), printed the retrieved entries before paying for answers, named exact files in every commit, and compared the PDF, the data and git hashes myself when ChatGPT's claims did not match.
 
-The full conversations are in `ai-logs\`. The mistakes I caught are in `AI_NOTES.md` and the decisions I made are in `DECISIONS.md`.
+I also used Antigravity for a read-only review of the finished repo (tests, secret scan, README check). The storefront and customer chat were built after the main work as extras; Part C is my chosen part.
+
+The Codex session logs are in ai-logs\. I also used Claude as a second reviewer of ChatGPT's output and Antigravity for a read-only review of the finished repo; those review sessions are not included in ai-logs. Local folder paths in the logs were replaced with <user>. The mistakes I caught are in `AI_NOTES.md` and the decisions I made are in `DECISIONS.md`.

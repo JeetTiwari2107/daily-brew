@@ -1,1 +1,1 @@
-Session logs go here, scrubbed before pushing.
+Included: the Codex sessions. Not included: review sessions with Claude and Antigravity. Local folder paths were replaced with <user>. Nothing else was edited.
